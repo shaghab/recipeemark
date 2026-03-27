@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Bookmark</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Recipe Bookmark</h1>
+      <a href="#" id="view-bookmarks">View All</a>
+    </header>
+
+    <div id="page-info">
+      <p class="page-title" id="page-title"></p>
+      <p class="page-url" id="page-url"></p>
+    </div>
+
+    <form id="bookmark-form">
+      <div class="field">
+        <label for="recipe-name">Recipe Name</label>
+        <input type="text" id="recipe-name" placeholder="e.g. Chocolate Lava Cake" required>
+      </div>
+
+      <div class="field">
+        <label for="recipe-type">Type</label>
+        <select id="recipe-type">
+          <option value="">-- Select type --</option>
+          <option value="dessert">Dessert</option>
+          <option value="salad">Salad</option>
+          <option value="soup">Soup</option>
+          <option value="appetizer">Appetizer</option>
+          <option value="main course">Main Course</option>
+          <option value="side dish">Side Dish</option>
+          <option value="breakfast">Breakfast</option>
+          <option value="beverage">Beverage</option>
+          <option value="snack">Snack</option>
+          <option value="other">Other</option>
+        </select>
+        <input type="text" id="recipe-type-custom" placeholder="Or enter custom type" class="custom-input">
+      </div>
+
+      <div class="field">
+        <label for="recipe-time">Cook Time (hours)</label>
+        <input type="number" id="recipe-time" min="0.1" max="72" step="0.25" placeholder="e.g. 1.5">
+      </div>
+
+      <div class="field">
+        <label for="ingredient-count">Ingredient Count</label>
+        <input type="number" id="ingredient-count" min="1" max="200" step="1" placeholder="e.g. 8">
+      </div>
+
+      <div class="field">
+        <label for="cuisine">Cuisine</label>
+        <select id="cuisine">
+          <option value="">-- Select cuisine --</option>
+          <option value="continental">Continental</option>
+          <option value="italian">Italian</option>
+          <option value="french">French</option>
+          <option value="chinese">Chinese</option>
+          <option value="japanese">Japanese</option>
+          <option value="indian">Indian</option>
+          <option value="mexican">Mexican</option>
+          <option value="mediterranean">Mediterranean</option>
+          <option value="american">American</option>
+          <option value="thai">Thai</option>
+          <option value="middle eastern">Middle Eastern</option>
+          <option value="greek">Greek</option>
+          <option value="other">Other</option>
+        </select>
+        <input type="text" id="cuisine-custom" placeholder="Or enter custom cuisine" class="custom-input">
+      </div>
+
+      <div class="field">
+        <label for="notes">Notes</label>
+        <textarea id="notes" rows="2" placeholder="Optional notes..."></textarea>
+      </div>
+
+      <div class="actions">
+        <button type="submit" id="save-btn">Save Bookmark</button>
+      </div>
+    </form>
+
+    <div id="status-msg" class="status hidden"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

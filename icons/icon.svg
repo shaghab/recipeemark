@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- Background circle -->
+  <circle cx="24" cy="24" r="22" fill="#c0392b"/>
+  <!-- Fork -->
+  <line x1="16" y1="10" x2="16" y2="22" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="13" y1="10" x2="13" y2="16" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="19" y1="10" x2="19" y2="16" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="13" y1="16" x2="19" y2="16" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="16" y1="22" x2="16" y2="38" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <!-- Bookmark shape -->
+  <path d="M26 10 L26 30 L32 25 L38 30 L38 10 Z" fill="white" opacity="0.9"/>
+</svg>

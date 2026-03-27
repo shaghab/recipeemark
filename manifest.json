@@ -1,0 +1,29 @@
+{
+  "manifest_version": 2,
+  "name": "Recipe Bookmark",
+  "version": "1.0.0",
+  "description": "Bookmark recipe pages with type, time, ingredients, and cuisine details",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "browser_action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "48": "icons/icon-48.png"
+    },
+    "default_title": "Recipe Bookmark"
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "activeTab"
+  ],
+  "page_action": {},
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "recipe-bookmark@extension",
+      "strict_min_version": "57.0"
+    }
+  }
+}

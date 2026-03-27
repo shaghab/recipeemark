@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Recipe Bookmarks</title>
+  <link rel="stylesheet" href="bookmarks.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="header-inner">
+        <h1>My Recipe Bookmarks</h1>
+        <span id="count-badge" class="count-badge">0 recipes</span>
+      </div>
+
+      <div class="controls">
+        <input type="text" id="search" placeholder="Search recipes...">
+
+        <select id="filter-type">
+          <option value="">All Types</option>
+          <option value="dessert">Dessert</option>
+          <option value="salad">Salad</option>
+          <option value="soup">Soup</option>
+          <option value="appetizer">Appetizer</option>
+          <option value="main course">Main Course</option>
+          <option value="side dish">Side Dish</option>
+          <option value="breakfast">Breakfast</option>
+          <option value="beverage">Beverage</option>
+          <option value="snack">Snack</option>
+          <option value="other">Other</option>
+        </select>
+
+        <select id="filter-cuisine">
+          <option value="">All Cuisines</option>
+          <option value="continental">Continental</option>
+          <option value="italian">Italian</option>
+          <option value="french">French</option>
+          <option value="chinese">Chinese</option>
+          <option value="japanese">Japanese</option>
+          <option value="indian">Indian</option>
+          <option value="mexican">Mexican</option>
+          <option value="mediterranean">Mediterranean</option>
+          <option value="american">American</option>
+          <option value="thai">Thai</option>
+          <option value="middle eastern">Middle Eastern</option>
+          <option value="greek">Greek</option>
+          <option value="other">Other</option>
+        </select>
+
+        <select id="sort-by">
+          <option value="newest">Newest First</option>
+          <option value="oldest">Oldest First</option>
+          <option value="name">Name A-Z</option>
+          <option value="time-asc">Quickest First</option>
+          <option value="time-desc">Longest First</option>
+          <option value="ingredients-asc">Fewest Ingredients</option>
+          <option value="ingredients-desc">Most Ingredients</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <div id="empty-state" class="empty-state hidden">
+        <p>No recipe bookmarks yet.</p>
+        <p>Click the extension icon on any recipe page to save one.</p>
+      </div>
+      <div id="bookmarks-grid" class="bookmarks-grid"></div>
+    </main>
+  </div>
+
+  <!-- Delete confirmation modal -->
+  <div id="confirm-modal" class="modal hidden">
+    <div class="modal-box">
+      <p>Delete this recipe bookmark?</p>
+      <div class="modal-actions">
+        <button id="confirm-delete" class="btn-danger">Delete</button>
+        <button id="cancel-delete" class="btn-secondary">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="bookmarks.js"></script>
+</body>
+</html>
